@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+# Data
+data/
+*.h5
+*.csv
+# OS
+.DS_Store
+# Notebook outputs
+executed/
